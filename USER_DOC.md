@@ -169,5 +169,3 @@ Ces dossiers sont créés automatiquement par `make`.
 | Mot de passe utilisateur MariaDB | `secrets/db_password.txt` |
 | Mot de passe root MariaDB | `secrets/db_root_password.txt` |
 | Login admin WordPress | Valeur de `WP_ADMIN_USER` dans `srcs/.env` |
-
-> Ces fichiers sont ignorés par Git (`.gitignore`). Ne les commite jamais.
